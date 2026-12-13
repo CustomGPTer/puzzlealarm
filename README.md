@@ -12,6 +12,18 @@
 
 Puzzle Alarm makes you solve a puzzle to switch the alarm off: sums, mini Sudoku, word scramble, word search, memory pairs and more, at the difficulty you choose. Health checks make sure it rings. No internet permission.
 
+### Puzzles
+
+- **Arithmetic:** Sums at your chosen difficulty.
+- **Word puzzles:** Word scramble and word search.
+- **Mini Sudoku and memory pairs:** For a sharper start.
+
+### Reliable alarms
+
+- **Alarm health:** Checks the settings Android needs for alarms to ring.
+- **Holiday pause:** Pause alarms without deleting them.
+- **Backup:** Export and restore your alarms locally.
+
 ## Download the Puzzle Alarm APK
 
 - **Official download:** [torusapps.com/puzzlealarm](https://torusapps.com/puzzlealarm/), with the app's screens, release notes and privacy X-ray.
