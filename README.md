@@ -23,6 +23,7 @@ Puzzle Alarm makes you solve a puzzle to switch the alarm off: sums, mini Sudoku
 - **Alarm health:** Checks the settings Android needs for alarms to ring.
 - **Holiday pause:** Pause alarms without deleting them.
 - **Backup:** Export and restore your alarms locally.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Preferences > Language.
 
 ## Download the Puzzle Alarm APK
 
