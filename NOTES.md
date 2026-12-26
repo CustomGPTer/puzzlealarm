@@ -1,7 +1,9 @@
-Puzzle Alarm 1.0.5
+## Puzzle Alarm 1.0.6
 
-New
-- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
-- Puzzle Alarm follows your phone's language, or pick one in Settings > Preferences > Language.
+- The vibration carries on if the power button is pressed while an alarm is ringing
+- If the ringing notice is swiped away, it comes straight back until the alarm is dealt with
+- If Puzzle Alarm stops while an alarm is ringing, opening it starts the alarm again
+- Backups that another app has labelled differently can be picked when restoring
+- Typing an answer is quicker on a slow phone
 
-Nothing else has changed. Install over your current Puzzle Alarm to keep everything.
+Installs over the earlier version and keeps everything.
